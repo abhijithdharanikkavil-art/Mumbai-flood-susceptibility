@@ -1,0 +1,15 @@
+test,model,part,threshold,rows,flood_rows,roc_auc,pr_auc,f1,precision,recall
+held-out years,terrain + rain,2023,0.7181,430646,838,0.9882,0.3757,0.463,0.3891,0.5716
+held-out years,terrain + rain,2024,0.7181,430646,741,0.9923,0.3933,0.4542,0.3396,0.6856
+held-out years,terrain + rain,2025,0.7181,430646,723,0.9943,0.3444,0.2968,0.4687,0.2172
+held-out years,terrain + rain,2023-2025 pooled,0.7181,1291938,2302,0.9908,0.3497,0.4265,0.3736,0.497
+held-out years,terrain only,2023,0.8098,430646,838,0.9885,0.4149,0.4725,0.4379,0.5131
+held-out years,terrain only,2024,0.8098,430646,741,0.993,0.3954,0.4806,0.4216,0.5587
+held-out years,terrain only,2025,0.8098,430646,723,0.9956,0.3695,0.4387,0.3809,0.5173
+held-out years,terrain only,2023-2025 pooled,0.8098,1291938,2302,0.9922,0.3916,0.4642,0.4134,0.5291
+held-out years,memory guess,2023,3.0,430646,838,0.943,0.555,0.6092,0.5993,0.6193
+held-out years,memory guess,2024,3.0,430646,741,0.9504,0.5177,0.5862,0.5439,0.6356
+held-out years,memory guess,2025,3.0,430646,723,0.8903,0.4527,0.5349,0.4908,0.5878
+held-out years,memory guess,2023-2025 pooled,3.0,1291938,2302,0.9288,0.5068,0.5776,0.5446,0.6147
+held-out places,terrain + rain,all squares pooled,,3875814,8791,0.9516,0.1115,0.1881,0.1263,0.3684
+held-out places,terrain only,all squares pooled,,3875814,8791,0.957,0.1157,0.2017,0.1407,0.3563

@@ -1,0 +1,14 @@
+,mean_abs_shap
+elevation_m,2.9526
+dist_road_m,0.9342
+slope_deg,0.7397
+dist_coast_m,0.6811
+landcover,0.5416
+dist_river_m,0.4349
+rain_season_total_mm,0.312
+building_fraction,0.2736
+building_count,0.2656
+twi,0.1944
+rain_max_3day_mm,0.1495
+rain_days_ge_64mm,0.1305
+rain_max_1day_mm,0.1085

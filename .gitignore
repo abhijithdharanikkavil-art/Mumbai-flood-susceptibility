@@ -1,0 +1,20 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Private settings (never upload)
+config/
+.env
+*.key
+
+# Big data and model files (re-create them with the scripts)
+data/
+cache/
+outputs/models/
+
+# Windows and editor files
+Thumbs.db
+.vscode/
+~$*

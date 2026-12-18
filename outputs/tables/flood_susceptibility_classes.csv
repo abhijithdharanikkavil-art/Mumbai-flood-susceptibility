@@ -1,0 +1,6 @@
+class,probability,cells,area_km2,pct_of_area,pct_of_flagged_flood_cells,flagged_rate_pct
+Very low,< 0.1 %,414167,372.8,96.17,0.0,0.0
+Low,0.1 - 0.5 %,6434,5.8,1.49,0.3,0.05
+Moderate,0.5 - 2 %,4036,3.6,0.94,2.1,0.52
+High,2 - 10 %,3816,3.4,0.89,15.5,3.97
+Very high,>= 10 %,2193,2.0,0.51,82.0,36.51
